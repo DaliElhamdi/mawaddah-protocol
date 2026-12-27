@@ -1,6 +1,6 @@
 # Privacy
 
-> **Status: describes protocol v0.1.0.** A staging relay and a production relay are running (since 2026-11-12), but no released app uses them yet. Everything about the relay and third parties is what the code in this repository does. The section "On the phones" describes the app, which is not public, so it cannot be checked here. The legal part (Tunisia, EU) is still to be written and reviewed before the app is released (last section).
+> **Status: describes protocol v0.2.0.** A staging relay and a production relay are running (since 2026-11-12), and so far only pre-release builds of the app use them. Everything about the relay and third parties is what the code in this repository does. The section "On the phones" describes the app, which is not public, so it cannot be checked here. The legal part (Tunisia, EU) is still to be written and reviewed before the app is released (last section).
 
 ## In plain words
 English:

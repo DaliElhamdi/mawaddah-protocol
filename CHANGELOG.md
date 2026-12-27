@@ -4,6 +4,18 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versioning: [S
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-27
+
+The question events of the app's Phase 2. It gathers `0.2.0-dev.1` and `0.2.0-dev.2` with no code change since; the entries below list the details. No wire change and no new protocol version since `0.1.0`, and the relay is unchanged. A 0.1.0 release keeps the new entity types unapplied and applies them after an update.
+
+### Added
+- Fifteen question entity types with their payload rules (issue #68), and the optional `thread_id` and `content_ref` of a `message`.
+- Wake-ups for the `create` of `answer_lock`, `answer`, `quiz_session` and `topic_thread` (issue #69).
+- Optional `note` on an `answer` (issue #74).
+
+### Changed
+- `PRIVACY.md`, `SECURITY.md`, `README.md` and `PROTOCOL.md`: the status lines name v0.2.0 and say that pre-release builds of the app use the relays.
+
 ## [0.2.0-dev.2] - 2026-11-21
 
 Pre-release for the app's answer screens (private #164): adds the optional `note` of an `answer` (issue #74). No wire change and no new protocol version since `0.1.0`.
