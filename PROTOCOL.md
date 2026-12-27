@@ -1,6 +1,6 @@
 # Mawaddah protocol
 
-> **Status: v1 draft, implemented in v0.1.0.** This is the wire format the `mawaddah_protocol` package and the relay implement in v0.1.0. Until v1.0.0 it may change, but only through a decision record (ADR 0006 and later, in the project's primary repository) and with committed test vectors. It has not been independently reviewed yet; a review is planned before v1.0.0.
+> **Status: v1 draft, implemented since v0.1.0 (current: v0.2.0).** This is the wire format the `mawaddah_protocol` package and the relay implement. Until v1.0.0 it may change, but only through a decision record (ADR 0006 and later, in the project's primary repository) and with committed test vectors. It has not been independently reviewed yet; a review is planned before v1.0.0.
 
 Mawaddah connects exactly two phones (one pair). Each phone keeps its data in an encrypted local database. Changes travel between the two phones as signed, end-to-end encrypted envelopes, carried by a **blind relay** that stores them for at most 30 days and cannot open them.
 
